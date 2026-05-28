@@ -1,0 +1,11 @@
+{
+  "vault_portal_path": "",
+  "destination_path": "D:\\ChronoVault",
+  "fallback_destination_path": "C:\\ChronoVault_Storage",
+  "stability_seconds": 5,
+  "check_interval_seconds": 2,
+  "max_workers": 3,
+  "enable_db": true,
+  "duplicate_action": "rename",
+  "log_level": "INFO"
+}

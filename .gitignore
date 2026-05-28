@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ChronoVault local storage & logs
+*.db
+*.log
+test_sandbox/
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# IDE / OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
