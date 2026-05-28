@@ -1,4 +1,4 @@
-# ChronoVault 🛡️
+# ChronoVault 🕑📁
 
 ChronoVault is a lightweight, robust Python background file automation system designed for Windows. It continuously monitors a designated portal folder on your Desktop (`vault_portal`), safely detects when file and folder transfers are fully completed, and automatically organizes them directly into weekly storage folders on your destination drive (`D:\ChronoVault` with automatic `C:` fallback).
 
